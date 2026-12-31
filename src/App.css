@@ -1847,6 +1847,596 @@ footer strong {
 }
 
 
+/* =========================================
+   MG WORKFLOW - COLORFUL DASHBOARD UPGRADE
+========================================= */
+
+.dashboard-stat {
+  position: relative;
+  overflow: hidden;
+  border: none;
+  border-radius: 18px;
+  padding: 24px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-stat:nth-child(1) {
+  background: linear-gradient(135deg, #e9e4ff, #d8ccff);
+}
+
+.dashboard-stat:nth-child(2) {
+  background: linear-gradient(135deg, #d9f8e8, #baf0d4);
+}
+
+.dashboard-stat:nth-child(3) {
+  background: linear-gradient(135deg, #fff0d5, #ffe0a3);
+}
+
+.dashboard-stat:nth-child(4) {
+  background: linear-gradient(135deg, #dcecff, #bedaff);
+}
+
+.dashboard-stat:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(55, 45, 90, 0.13);
+}
+
+.dashboard-stat > span {
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 14px;
+  width: 52px;
+  height: 52px;
+  font-size: 24px;
+}
+
+.dashboard-stat h3 {
+  color: #25233a;
+  font-size: 30px;
+  font-weight: 750;
+}
+
+.dashboard-stat p {
+  color: #514b67;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dashboard-item {
+  padding: 14px 16px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  background: #f8f7fc;
+  border: 1px solid #efedf5;
+  transition: background 0.2s ease;
+}
+
+.dashboard-item:hover {
+  background: #eeebff;
+}
 
 
 
+
+
+/* =========================================
+   MG WORKFLOW - MODERN SIDEBAR UPGRADE
+========================================= */
+
+.sidebar {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f6ff 100%);
+  border-right: 1px solid #ece8f8;
+}
+
+.brand {
+  padding-bottom: 32px;
+}
+
+.brand-icon {
+  box-shadow: 0 5px 14px rgba(120, 83, 220, 0.2);
+}
+
+.menu-label {
+  color: #9a91b2;
+  letter-spacing: 1.5px;
+  font-weight: 750;
+}
+
+.navigation {
+  gap: 9px;
+}
+
+.navigation a {
+  border-radius: 13px;
+  padding: 15px 18px;
+  margin: 0 8px;
+  color: #77728a;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.navigation a:hover {
+  background: #f1edff;
+  color: #7651d5;
+  transform: translateX(3px);
+}
+
+.navigation a.active {
+  background: linear-gradient(135deg, #eee8ff, #e2d8ff);
+  color: #7048cf;
+  font-weight: 750;
+  box-shadow: 0 4px 12px rgba(112, 72, 207, 0.08);
+}
+
+.profile {
+  border-top: 1px solid #eeeaf7;
+  padding-top: 18px;
+}
+
+/* SIDEBAR TEXT COLOR FIX */
+
+.brand h2 {
+  color: #35285e;
+}
+
+.brand span {
+  color: #8b83a3;
+}
+
+.menu-label {
+  color: #9a91b2;
+}
+
+.navigation a {
+  color: #77728a;
+}
+
+.navigation a:hover {
+  color: #7651d5;
+}
+
+.navigation a.active {
+  color: #7048cf;
+}
+
+.profile strong {
+  color: #35285e;
+}
+
+.profile span {
+  color: #8b83a3;
+}
+
+
+/* MG WORKFLOW - PREMIUM SIDEBAR */
+
+.sidebar {
+  background: #182338;
+  border-right: none;
+  padding: 28px 16px;
+}
+
+.brand {
+  padding: 0 8px 30px;
+  margin-bottom: 30px;
+}
+
+.brand-icon {
+  background: linear-gradient(135deg, #7c83ff, #a78bfa);
+  color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(124, 131, 255, 0.35);
+}
+
+.brand h2 {
+  color: #ffffff;
+  font-size: 19px;
+  letter-spacing: -0.5px;
+}
+
+.brand span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.menu-label {
+  color: #94a3b8;
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  margin: 0 12px 14px;
+}
+
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.navigation a {
+  color: #cbd5e1;
+  padding: 14px 15px;
+  margin: 0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  border-left: 3px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.navigation a:hover {
+  background: #26354d;
+  color: #ffffff;
+  transform: translateX(3px);
+}
+
+.navigation a.active {
+  background: #34436a;
+  color: #ffffff;
+  border-left: 3px solid #a78bfa;
+  font-weight: 700;
+  box-shadow: none;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+}
+
+.profile {
+  border-top: 1px solid #334155;
+  padding-top: 20px;
+}
+
+.profile .avatar {
+  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  color: #ffffff;
+}
+
+.profile strong {
+  color: #ffffff;
+}
+
+.profile span {
+  color: #94a3b8;
+}
+
+/* MG WORKFLOW - PREMIUM DASHBOARD */
+
+body,
+.main-content {
+  background: #f4f7fb;
+  color: #1e293b;
+}
+
+.main-content {
+  padding: 30px 38px;
+}
+
+.topbar {
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 35px;
+}
+
+.dashboard-workspace {
+  padding: 12px 0 25px;
+  gap: 28px;
+}
+
+.dashboard-welcome {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    115deg,
+    #253b70,
+    #4768c9 65%,
+    #6488ed
+  );
+  padding: 35px;
+  border-radius: 22px;
+  color: #ffffff;
+  box-shadow: 0 10px 28px rgba(55, 85, 165, 0.18);
+}
+
+.dashboard-welcome h3 {
+  color: #c4d5ff;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.dashboard-welcome h1 {
+  color: #ffffff;
+  font-size: 34px;
+  font-weight: 800;
+  margin: 14px 0;
+  letter-spacing: -1px;
+}
+
+.dashboard-welcome p {
+  color: #e1e9ff;
+  font-size: 15px;
+}
+
+.dashboard-date {
+  color: #64748b;
+  font-weight: 600;
+}
+
+.dashboard-stats {
+  gap: 20px;
+  margin: 0;
+}
+
+.dashboard-stat {
+  border-radius: 18px;
+  padding: 25px 22px;
+  border: 1px solid rgba(255,255,255,0.8);
+  box-shadow: 0 7px 20px rgba(30,41,59,0.06);
+}
+
+.dashboard-stat:nth-child(1) {
+  background: #e9edff;
+}
+
+.dashboard-stat:nth-child(2) {
+  background: #dff8ed;
+}
+
+.dashboard-stat:nth-child(3) {
+  background: #fff0dd;
+}
+
+.dashboard-stat:nth-child(4) {
+  background: #e0f2ff;
+}
+
+.dashboard-stat > span {
+  background: rgba(255,255,255,0.85);
+}
+
+.dashboard-stat h3 {
+  color: #1e293b;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.dashboard-stat p {
+  color: #52627b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dashboard-stat:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 28px rgba(30,41,59,0.12);
+}
+
+.dashboard-panels {
+  gap: 24px;
+}
+
+.dashboard-panel {
+  background: #ffffff;
+  padding: 28px;
+  border: 1px solid #e9eef5;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(30,41,59,0.05);
+}
+
+.dashboard-panel h2 {
+  color: #233451;
+  font-size: 19px;
+  font-weight: 750;
+  margin-bottom: 22px;
+}
+
+.dashboard-item {
+  background: #f5f8fc;
+  border: 1px solid #edf1f7;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 10px;
+}
+
+.dashboard-item:hover {
+  background: #eaf1ff;
+  border-color: #dce7fa;
+}
+
+.dashboard-item strong {
+  color: #334563;
+}
+
+.dashboard-item span {
+  color: #64748b;
+}
+
+/* =========================================
+   MG WORKFLOW - PREMIUM PROJECTS PAGE
+========================================= */
+
+.projects-workspace {
+  gap: 28px;
+}
+
+.projects-heading h2 {
+  color: #233451;
+  font-size: 27px;
+  font-weight: 800;
+}
+
+.projects-heading p {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.project-form {
+  width: 100%;
+  max-width: 720px;
+  background: #ffffff;
+  border: 1px solid #e5ebf3;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(30, 41, 59, 0.05);
+}
+
+.project-form h3 {
+  color: #233451;
+  font-size: 19px;
+}
+
+.project-form label,
+.project-edit-form label {
+  color: #475569;
+}
+
+.project-form input,
+.project-form textarea,
+.project-form select,
+.project-edit-form input,
+.project-edit-form textarea,
+.project-edit-form select {
+  background: #f8fafc;
+  border: 1px solid #dce4ef;
+  border-radius: 10px;
+  color: #1e293b;
+}
+
+.project-form input:focus,
+.project-form textarea:focus,
+.project-form select:focus,
+.project-edit-form input:focus,
+.project-edit-form textarea:focus,
+.project-edit-form select:focus {
+  border-color: #6488ed;
+  box-shadow: 0 0 0 3px rgba(100, 136, 237, 0.12);
+}
+
+.project-list > h3 {
+  color: #233451;
+  font-size: 20px;
+}
+
+.project-card {
+  width: 100%;
+  max-width: 850px;
+  background: #ffffff;
+  border: 1px solid #e5ebf3;
+  border-radius: 18px;
+  padding: 26px;
+  box-shadow: 0 8px 24px rgba(30, 41, 59, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 13px 28px rgba(30, 41, 59, 0.09);
+}
+
+.project-card-header h3 {
+  color: #233451;
+  font-size: 19px;
+}
+
+.project-status {
+  background: #e8efff;
+  color: #365db5;
+  border-radius: 20px;
+  padding: 7px 13px;
+}
+
+.project-card > p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.project-dates {
+  color: #64748b;
+}
+
+.project-actions button,
+.project-edit-form button {
+  background: #e8efff;
+  color: #365db5;
+  border-radius: 9px;
+  padding: 10px 17px;
+}
+
+.project-actions button:hover,
+.project-edit-form button:hover {
+  background: #365db5;
+  color: #ffffff;
+}
+
+.project-actions .delete-event {
+  background: #fff0f0;
+  color: #c24141;
+}
+
+.project-actions .delete-event:hover {
+  background: #c24141;
+  color: #ffffff;
+}
+/* MG WORKFLOW - WORKSPACE FINISHING TOUCH */
+
+body,
+.main-content {
+  background: #edf2f8;
+}
+
+.dashboard-panel,
+.calendar-workspace,
+.tasks-workspace,
+.project-form,
+.project-card,
+.learning-form,
+.learning-card {
+  background: #ffffff;
+  border: 1px solid #dfe7f1;
+  box-shadow: 0 10px 28px rgba(35, 52, 81, 0.07);
+}
+
+.dashboard-item {
+  background: #f0f5fc;
+  border-color: #e2eaf5;
+}
+
+.dashboard-item:hover {
+  background: #e4edfb;
+}
+
+.project-card:hover,
+.learning-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(35, 52, 81, 0.10);
+}
+
+/* MG WORKFLOW - DASHBOARD VISUAL UPGRADE */
+
+.main-content {
+  background: linear-gradient(135deg, #edf2fa 0%, #e7eef8 50%, #f3f6fc 100%);
+  min-height: 100vh;
+}
+
+.dashboard-panel {
+  background: linear-gradient(145deg, #ffffff, #f4f7fc);
+  border: 1px solid #dce5f1;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(30, 50, 85, 0.08);
+}
+
+.dashboard-item {
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(30, 50, 85, 0.09);
+}
+/* FIX DASHBOARD DATE VISIBILITY */
+
+.dashboard-date {
+  color: #ffffff !important;
+  font-weight: 700;
+  opacity: 1;
+  margin-top: 12px;
+}
